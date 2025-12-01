@@ -7,12 +7,12 @@ export const projectList: projectType[] = [
     live_link: "https://www.lntecc.com/"
   },
   {
-    logo: "/project/1.jpg",
-    title: "Ladnu and Didwana Sewerage Network Project",
+    logo: "/project/2.jpg",
+    title: "Ladnu & Didwana Sewerage Network Project",
     live_link: "https://www.lntecc.com/",
   },
   {
-    logo: "/project/2.jpg",
+    logo: "/project/3.jpg",
     title: "Allahabad Sewerage Network Project",
     live_link: "https://www.lntecc.com/",
   },
