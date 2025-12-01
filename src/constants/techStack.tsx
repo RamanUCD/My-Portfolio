@@ -9,7 +9,7 @@ import {
   SiPostman,
   SiRedux,
   SiStorybook,
-  SiAutocad,SiEnterprisedb
+  SiAutocad,SiEnterprisedb,SiCanva
 } from "react-icons/si";
 import { GrOracle } from "react-icons/gr";
 import { MdOutlineAccessTimeFilled,MdLeaderboard,MdAttachMoney,MdOutlineInventory,MdOutlineManageAccounts } from "react-icons/md";
@@ -54,19 +54,19 @@ export const techStack: any = [
       },
       {
         id: 3,
-        name: "Problem-solving",
+        name: "Problem-Solving",
         icon: <TbBrandGoogleBigQuery className="text-4xl" />,
         type: "language",
       },
       {
         id: 4,
-        name: "Time management",
+        name: "Time Management",
         icon: <MdOutlineAccessTimeFilled className="text-4xl" />,
         type: "framework",
       },
       {
         id: 5,
-        name: "Critical thinking",
+        name: "Critical Thinking",
         icon: <FaRegLightbulb className="text-4xl" />,
         type: "framework",
       }
@@ -85,25 +85,25 @@ export const techStack: any = [
       },
       {
         id: 2,
-        name: "Risk management",
+        name: "Risk Management",
         icon: <RiSkull2Line className="text-4xl" />,
         type: "framework",
       },
       {
         id: 3,
-        name: "Analytical thinking",
+        name: "Analytical Thinking",
         icon: <FaRegLightbulb className="text-4xl" />,
         type: "framework",
       },
       {
         id: 4,
-        name: "Inventory Management",
+        name: "Procurement Mgmt.",
         icon: <MdOutlineInventory className="text-4xl" />,
         type: "framework",
       },
       {
         id: 5,
-        name: "Cost management",
+        name: "Cost Management",
         icon: <MdAttachMoney className="text-4xl" />,
         type: "database",
       }
@@ -129,7 +129,7 @@ export const techStack: any = [
       },
       {
         id: 3,
-        name: "Enterprise Portal",
+        name: "ERP",
         icon: <SiEnterprisedb className="text-4xl" />,
         type: "UI documentation",
       },
@@ -149,6 +149,12 @@ export const techStack: any = [
         id: 6,
         name: "MS PowerPoint",
         icon: <AiOutlineFilePpt className="text-4xl" />,
+        type: "API testing",
+      },
+      {
+        id: 7,
+        name: "Canva",
+        icon: <SiCanva className="text-4xl" />,
         type: "API testing",
       },
     ],

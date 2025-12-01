@@ -88,7 +88,7 @@ function ExperienceSection() {
                 className="absolute -left-[80px] top-[45%] -translate-y-1/2 w-20 h-20 rounded-full bg-[radial-gradient(circle,_rgba(255,255,0,0.7)_0%,_rgba(255,255,0,0.7)_50%,_transparent_80%)] blur-3xl pointer-events-none"
               />
 
-              <div className="flex items-center gap-4 mb-2">
+              <div className="flex items-center gap-6 mb-3">
                 <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center">
                   <Image
                     src={exp.logo}
@@ -111,14 +111,22 @@ function ExperienceSection() {
               </div>
               <p className="text-sm opacity-70 mb-4 text-[#8892b0]">{exp.date}</p>
               <ul>
-                {exp?.description?.split("▹").map((item, idx) => (
-                  <li
-                    key={idx}
-                    className="relative elative before:content-['▹'] before:absolute before:left-0 before:text-[#64ffda]  px-7 mb-2.5 text-lg leading-[1.3] font-normal font-space text-[#8892b0]"
-                  >
-                    {item}
-                  </li>
-                ))}
+                {exp?.description?.split("▹").map((item, idx) => {
+                  const [beforeColon, afterColon] = item.split(":");
+
+                  return (
+                    <li
+                      key={idx}
+                      className="relative before:content-['▹'] before:absolute before:left-0 before:text-[#64ffda] px-7 mb-2.5 text-lg leading-[1.3] font-normal font-space text-[#8892b0]"
+                    >
+                      <span className="text-white">
+                        {beforeColon}
+                        {afterColon !== undefined ? ":" : ""}
+                      </span>
+                      {afterColon ? ` ${afterColon}` : ""}
+                    </li>
+                  );
+                })}
               </ul>
             </motion.div>
           ))}
